@@ -1,0 +1,22 @@
+{
+  "name": "node_task",
+  "version": "1.0.0",
+  "description": "Starter for a Node.js REST API task",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "author": "vladkhrychov",
+  "license": "ISC",
+  "dependencies": {
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "supertest": "^6.3.3"
+  }
+}
